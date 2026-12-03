@@ -12,6 +12,7 @@ You will:
 - Use Mongoose references to relate bookings to users and events
 - Use `.populate()` where appropriate to return related data
 - Make consistent updates to GitHub as you progress
+- It is up to you to determine what additional properties (required, unique, default, etc.) are added to the types in your Schema
 
 
 You can structure your project using **Models**, **Routes**, and **Controllers** OR **Bookings**, **Events**, and **Users** inside a routes folder.
