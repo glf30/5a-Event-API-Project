@@ -2,14 +2,19 @@
 
 ## Project Overview
 
-You will design and build the backend for **EventHub**, a basic event management system.
+You will design and build the backend for **EventHub**, a basic event management system.  You should create a repository on GitHub to keep track of your project.
 You will:
 
 - Design MongoDB models for key entities
 - Build a RESTful API using Node.js, Express, and Mongoose
-- Implement filtering on event listings
-- Handle relationships between collections using Mongoose references
+- Implement filtering on event listings where noted
 - Develop clean and modular code with proper error handling
+- Use Mongoose references to relate bookings to users and events
+- Use `.populate()` where appropriate to return related data
+- Make consistent updates to GitHub as you progress
+
+
+You can structure your project using **Models**, **Routes**, and **Controllers** OR **Bookings**, **Events**, and **Users** inside a routes folder.
 
 ---
 
@@ -27,7 +32,7 @@ You will:
   - `price` *(number)*
   - `availableTickets` *(number, default value greater than 0)*
 - Events should support **filtering** through query parameters:
-  - Filter by category, date, and price range
+  - Filter by category, date, and price range (we'll do this together in class!)
 
 #### Example Query:
 
@@ -61,14 +66,6 @@ GET /events?category=conference&minPrice=10&maxPrice=100&date=2025-01-01
   - Updating or cancelling a booking
   - Viewing all bookings for a user
 - Decrease available tickets when a booking is made
-
----
-
-## Project Guidelines
-
-- Structure your project using **Models**, **Routes**, and **Controllers** OR **Bookings**, **Events**, and **Users** inside a routes folder.
-- Use Mongoose references to relate bookings to users and events
-- Use `.populate()` where appropriate to return related data
 
 ---
 
