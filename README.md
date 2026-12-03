@@ -64,7 +64,7 @@ GET /events?category=conference&minPrice=10&maxPrice=100&date=2025-01-01
   - `status` *("confirmed", "cancelled")*
 - Endpoints should allow:
   - Creating a booking
-  - Updating or cancelling a booking
+  - Updating a booking
   - Viewing all bookings for a user
 - Decrease available tickets when a booking is made
 
