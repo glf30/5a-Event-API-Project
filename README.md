@@ -66,7 +66,7 @@ GET /events?category=conference&minPrice=10&maxPrice=100&date=2025-01-01
   - Creating a booking
   - Updating a booking
   - Viewing all bookings for a user
-- Decrease available tickets when a booking is made
+- Decrease available tickets from the event when a booking is made
 
 ---
 
